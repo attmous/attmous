@@ -4,14 +4,6 @@ I am a part-time M.Sc. student in [Artificial Intelligence for Connected Industr
 
 I have an electrical engineering degree and 10+ years taking embedded and automotive software to production. I am based in the Stuttgart Area, Germany. My personal site is [attmous.com](https://attmous.com).
 
-## Now
-
-At Notchbit, since July 2026, I lead integration of the POD2.0 autonomy platform onto partner robots and vehicles. The work covers perception, navigation, and motion control. Day to day I use C++ and ROS 2, NVIDIA Isaac Sim, and multi-arch CI. I test in the lab and in the field. The role is remote, alongside the AI4CI degree.
-
-## Previously
-
-At Mercedes-Benz I worked on the integration and release path for L2 and L2++ ADAS on NVIDIA Orin AGX, including CI through SIL and HIL, and secure boot.
-
 ## Focus
 
 - Autonomy and ADAS software integration on vehicle and robot targets
