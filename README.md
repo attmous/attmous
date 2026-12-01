@@ -1,6 +1,6 @@
 # Moustafa Attia
 
-I am a part-time M.Sc. student in [Artificial Intelligence for Connected Industries (AI4CI)](https://www.uni-ulm.de/en/einrichtungen/saps/studiengaenge/artificial-intelligence-for-connected-industries/) at Ulm University. I am Integration Lead at Notchbit.
+I am a part-time M.Sc. student in [Artificial Intelligence for Connected Industries (AI4CI)](https://www.uni-ulm.de/en/einrichtungen/saps/studiengaenge/artificial-intelligence-for-connected-industries/) at Ulm University. 
 
 I have an electrical engineering degree and 10+ years taking embedded and automotive software to production. I am based in the Stuttgart Area, Germany. My personal site is [attmous.com](https://attmous.com).
 
