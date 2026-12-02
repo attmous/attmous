@@ -1,6 +1,6 @@
 # Moustafa Attia
 
-I integrate autonomy software for mobile robots, drawing on more than a decade of experience shipping embedded software for cars.
+I integrate autonomy software for mobile robots, with over a decade of experience shipping embedded software for cars.
 
 Part-time M.Sc. student in [Artificial Intelligence for Connected Industries (AI4CI)](https://www.uni-ulm.de/en/einrichtungen/saps/studiengaenge/artificial-intelligence-for-connected-industries/) at Ulm University, focusing on robotics.
 
@@ -8,10 +8,10 @@ Stuttgart area, Germany · [attmous.com](https://attmous.com)
 
 ## Focus
 
-- ADAS software integration and release engineering, including SIL/HIL validation
-- Mobile robot navigation, from localization and path planning to control
-- Robot simulation and reinforcement learning pipelines for policy training and evaluation
-- Sim-to-real policy deployment and on-robot validation
+- ADAS software integration and release engineering
+- Mobile robot navigation and control
+- Robot simulation and reinforcement learning pipelines
+- Closing the sim-to-real gap
 
 ## Stack
 
@@ -28,11 +28,3 @@ Stuttgart area, Germany · [attmous.com](https://attmous.com)
 ![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-76B900?style=flat-square&logo=nvidia&logoColor=black)
 ![Isaac Lab](https://img.shields.io/badge/Isaac_Lab-76B900?style=flat-square&logo=nvidia&logoColor=black)
 ![OpenUSD](https://img.shields.io/badge/OpenUSD-475569?style=flat-square)
-
-##Projects
-
-- [LR-ROSI Rescue](https://github.com/attmous/ai4ci-lr-rosi-rescue) — AI4CI project that trains and evaluates navigation policies for a simulated TIAGo in Flatland Rescue and runs them through ROS 2. [Demo](https://github.com/attmous/ai4ci-lr-rosi-rescue/blob/main/results/gifs/l1_D_seed0_success.gif) · [Results](https://github.com/attmous/ai4ci-lr-rosi-rescue#results)
-- [yoyopod](https://github.com/attmous/yoyopod) — Raspberry Pi music player and phone for kids, with parent-managed contacts and local playback.
-- [Display HAT Mini on Radxa Cubie A7Z](https://github.com/attmous/pimoroni-displayhatmini-cubie-a7z) — Linux driver for the Pimoroni display.
-- [grocy-mcp](https://github.com/attmous/grocy-mcp) — Python MCP server and CLI for Grocy, with a [Home Assistant add-on](https://github.com/attmous/grocy-mcp-addon).
-- [sprints](https://github.com/attmous/sprints) — Hermes Agent plugin for supervised software development workflows.
