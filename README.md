@@ -1,29 +1,39 @@
 # Moustafa Attia
 
-I am a part-time M.Sc. student in [Artificial Intelligence for Connected Industries (AI4CI)](https://www.uni-ulm.de/en/einrichtungen/saps/studiengaenge/artificial-intelligence-for-connected-industries/) at Ulm University. 
+I integrate autonomy software for mobile robots, drawing on more than a decade of experience shipping embedded software for cars.
 
-I have an electrical engineering degree and 10+ years taking embedded and automotive software to production. I am based in the Stuttgart Area, Germany. My personal site is [attmous.com](https://attmous.com).
+Part-time M.Sc. student in [Artificial Intelligence for Connected Industries (AI4CI)](https://www.uni-ulm.de/en/einrichtungen/saps/studiengaenge/artificial-intelligence-for-connected-industries/) at Ulm University, focusing on robotics.
+
+Stuttgart area, Germany · [attmous.com](https://attmous.com)
 
 ## Focus
 
-- Autonomy and ADAS software integration on vehicle and robot targets
-- Release engineering, including CI through SIL and HIL, multi-arch builds, and secure boot
+- ADAS software integration and release engineering, including SIL/HIL validation
+- Mobile robot navigation, from localization and path planning to control
+- Robot simulation and reinforcement learning pipelines for policy training and evaluation
+- Sim-to-real policy deployment and on-robot validation
 
 ## Stack
 
-![C++](https://img.shields.io/badge/C++-00599C?logo=cplusplus&logoColor=white)
-![ROS 2](https://img.shields.io/badge/ROS_2-22314E?logo=ros&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?logo=rust&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-76B900?logo=nvidia&logoColor=white)
+**Languages**  
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
-## Projects
+**Robotics & systems**  
+![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 
-| Project | Description |
-| --- | --- |
-| [yoyopod](https://github.com/attmous/yoyopod) | Raspberry Pi music player and phone for kids aged 7-14, with parent-managed contacts and local playback. |
-| [grocy-mcp](https://github.com/attmous/grocy-mcp) | Python MCP server and CLI for Grocy, so agents and the terminal can manage stock, shopping lists, recipes, and chores. |
-| [grocy-mcp-addon](https://github.com/attmous/grocy-mcp-addon) | Home Assistant add-on that runs grocy-mcp as an HTTP MCP server. |
-| [sprints](https://github.com/attmous/sprints) | Hermes-Agent plugin for durable, supervised SDLC workflows. |
-| [pimoroni-displayhatmini-cubie-a7z](https://github.com/attmous/pimoroni-displayhatmini-cubie-a7z) | Pimoroni Display HAT Mini driver for the Radxa Cubie A7Z, using spidev and gpiod instead of RPi.GPIO. |
+**Simulation**  
+![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-76B900?style=flat-square&logo=nvidia&logoColor=black)
+![Isaac Lab](https://img.shields.io/badge/Isaac_Lab-76B900?style=flat-square&logo=nvidia&logoColor=black)
+![MuJoCo](https://img.shields.io/badge/MuJoCo-334155?style=flat-square&logo=deepmind&logoColor=white)
+
+
+##Projects
+
+- [LR-ROSI Rescue](https://github.com/attmous/ai4ci-lr-rosi-rescue) — AI4CI project that trains and evaluates navigation policies for a simulated TIAGo in Flatland Rescue and runs them through ROS 2. [Demo](https://github.com/attmous/ai4ci-lr-rosi-rescue/blob/main/results/gifs/l1_D_seed0_success.gif) · [Results](https://github.com/attmous/ai4ci-lr-rosi-rescue#results)
+- [yoyopod](https://github.com/attmous/yoyopod) — Raspberry Pi music player and phone for kids, with parent-managed contacts and local playback.
+- [Display HAT Mini on Radxa Cubie A7Z](https://github.com/attmous/pimoroni-displayhatmini-cubie-a7z) — Linux driver for the Pimoroni display.
+- [grocy-mcp](https://github.com/attmous/grocy-mcp) — Python MCP server and CLI for Grocy, with a [Home Assistant add-on](https://github.com/attmous/grocy-mcp-addon).
+- [sprints](https://github.com/attmous/sprints) — Hermes Agent plugin for supervised software development workflows.
