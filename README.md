@@ -27,8 +27,7 @@ Stuttgart area, Germany · [attmous.com](https://attmous.com)
 **Simulation**  
 ![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-76B900?style=flat-square&logo=nvidia&logoColor=black)
 ![Isaac Lab](https://img.shields.io/badge/Isaac_Lab-76B900?style=flat-square&logo=nvidia&logoColor=black)
-![MuJoCo](https://img.shields.io/badge/MuJoCo-334155?style=flat-square&logo=deepmind&logoColor=white)
-
+![OpenUSD](https://img.shields.io/badge/OpenUSD-475569?style=flat-square)
 
 ##Projects
 
